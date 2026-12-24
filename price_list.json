@@ -1,0 +1,15 @@
+{
+  "shop_name": "Mama's Kitchen",
+  "address": "Yellow Page, Phase 2, Site 2, Abuja",
+  "menu": [
+    {"item": "Jollof Rice + Chicken", "price": 4500},
+    {"item": "Fried Rice + Chicken", "price": 4500},
+    {"item": "Ofada + Assorted", "price": 5000},
+    {"item": "White Rice + Stew", "price": 4000},
+    {"item": "Small Chops (5 pcs)", "price": 3000},
+    {"item": "Zobo (1 bottle)", "price": 1500}
+  ],
+  "delivery_fee": 1500,
+  "delivery_time": "30-40 mins",
+  "location": "Abuja"
+}
